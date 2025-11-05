@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Colores</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <h1 class="titulo">Aprendiendo los Colores</h1>
+    <div id="color-display" class="color-display"></div>
+
+    <div class="container">
+        <div class="card rojo" data-color="rojo">
+            <img src="img/rojo.png" alt="rojo">
+        </div>
+        <div class="card azul" data-color="azul">
+            <img src="img/azul.png" alt="azul">
+        </div>
+        <div class="card amarillo" data-color="amarillo">
+            <img src="img/amarillo.png" alt="amarillo">
+        </div>
+    </div>
+
+    <!-- Audios de colores -->
+    <audio id="audio-rojo" src="audio/rojo.mp3"></audio>
+    <audio id="audio-azul" src="audio/azul.mp3"></audio>
+    <audio id="audio-amarillo" src="audio/amarillo.mp3"></audio>
+
+    <!-- Música de fondo -->
+    <audio id="musica-fondo" src="audio/musica.mp3" loop></audio>
+
+    <script src="./app.js"></script>
+</body>
+</html>
