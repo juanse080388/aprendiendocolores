@@ -44,12 +44,14 @@ body {
 .container {
   display: flex;
   justify-content: center;
-  flex-wrap: wrap;
-  gap: 30px;
+  flex-wrap: nowrap;  /* por defecto, todas en una fila */
+  gap: 20px;
   padding: 20px;
+  overflow-x: auto;   /* permite scroll horizontal en pantallas muy chicas */
 }
 
 .card {
+  min-width: 140px;   /* tamaño mínimo para móviles */
   width: 180px;
   height: 180px;
   border-radius: 20px;
@@ -79,3 +81,24 @@ body {
 .rojo { background-color: #ff2e2e; }
 .azul { background-color: #2e6bff; }
 .amarillo { background-color: #ffdb2e; }
+
+/* Media queries para pantallas pequeñas */
+@media (max-width: 500px) {
+  .container {
+    flex-wrap: wrap;   /* permite que se bajen las cartas si no entran en una fila */
+    gap: 15px;
+  }
+
+  .card {
+    width: 140px;
+    height: 140px;
+  }
+
+  .color-display {
+    font-size: 2.2em;
+  }
+
+  .titulo {
+    font-size: 2em;
+  }
+}
